@@ -1,0 +1,220 @@
+# WordPress Experience & Itinerary Management Plugin - Translation Template
+# Copyright (C) 2025 Your Company
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WordPress Experience & Itinerary Management Plugin Suite 1.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/your-company/experience-plugin/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-01-27 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: experience-plugin\n"
+
+#: experience-plugin.php:103
+msgid "Experience Plugin requires WordPress 6.4+, WooCommerce 8.0+, and PHP 8.1+"
+msgstr ""
+
+#: experience-plugin.php:104
+msgid "Plugin Activation Error"
+msgstr ""
+
+#: experience-plugin.php:227
+msgid "Experience Plugin requires WordPress %1$s+, WooCommerce %2$s+, and PHP %3$s+. Please update your system."
+msgstr ""
+
+#: includes/privacy/class-privacy-integration.php:45
+msgid "User Data"
+msgstr ""
+
+#: includes/privacy/class-privacy-integration.php:46
+msgid "User account information from Experience Plugin."
+msgstr ""
+
+#: includes/privacy/class-privacy-integration.php:55
+msgid "Booking Data"
+msgstr ""
+
+#: includes/privacy/class-privacy-integration.php:56
+msgid "Experience booking information and history."
+msgstr ""
+
+#: includes/privacy/class-privacy-integration.php:65
+msgid "Delivery Order Data"
+msgstr ""
+
+#: includes/privacy/class-privacy-integration.php:66
+msgid "Delivery order information and history."
+msgstr ""
+
+# Common strings that might be used throughout the plugin
+msgid "Experience Plugin"
+msgstr ""
+
+msgid "Experiences"
+msgstr ""
+
+msgid "Experience"
+msgstr ""
+
+msgid "Bookings"
+msgstr ""
+
+msgid "Booking"
+msgstr ""
+
+msgid "Delivery Orders"
+msgstr ""
+
+msgid "Delivery Order"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Privacy"
+msgstr ""
+
+msgid "Security"
+msgstr ""
+
+msgid "Export"
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Save Changes"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "View"
+msgstr ""
+
+msgid "Add New"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Inactive"
+msgstr ""
+
+msgid "Draft"
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "Completed"
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Required"
+msgstr ""
+
+msgid "Optional"
+msgstr ""
+
+msgid "Success"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "Please wait..."
+msgstr ""
+
+msgid "Are you sure?"
+msgstr ""
+
+msgid "This action cannot be undone."
+msgstr ""
+
+msgid "Invalid data provided."
+msgstr ""
+
+msgid "Permission denied."
+msgstr ""
+
+msgid "Item not found."
+msgstr ""
+
+msgid "Operation failed."
+msgstr ""
+
+msgid "Operation completed successfully."
+msgstr ""

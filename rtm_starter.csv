@@ -1,0 +1,142 @@
+Req_ID,Type,Title,Use_Cases,Acceptance_Criteria,Test_ID(s),Code_Area(s),Status
+FR-1.1,FR,WP auth + SSO,"UC-01,UC-10",,,/includes/auth/,Unmapped
+FR-1.2,FR,Custom roles/caps,UC-10,,,/includes/roles/,Unmapped
+FR-1.3,FR,MFA integration,UC-01,,,/includes/auth/mfa/,Unmapped
+FR-1.4,FR,Audit logs,UC-10,,,/includes/audit/,Unmapped
+FR-1.5,FR,Multisite support,UC-10,,,/includes/multisite/,Unmapped
+FR-2.1,FR,Create offerings (CPT),UC-02,,,/includes/post-types/offering.php,Unmapped
+FR-2.2,FR,Inventory items (CPT),UC-02,,,/includes/post-types/inventory.php,Unmapped
+FR-2.3,FR,Provider dashboard,UC-04,,,/includes/provider/dashboard.php,Unmapped
+FR-2.4,FR,WooCommerce bundles,UC-03,,,/includes/woocommerce/bundles.php,Unmapped
+FR-2.5,FR,Capacities & waitlists,UC-02,,,/includes/capacity/manager.php,Unmapped
+FR-2.6,FR,Taxonomies/filtering,UC-02,UC-03,,/includes/taxonomies/,Unmapped
+FR-3.1,FR,Search/filter/cart,UC-03,,,/includes/woocommerce/search.php,Unmapped
+FR-3.2,FR,Hosted payment (SAQ-A),UC-03,AC-3.2,,/includes/payments/,Unmapped
+FR-3.3,FR,3-D Secure 2.x,UC-03,AC-3.3,,/includes/payments/3ds.php,Unmapped
+FR-3.4,FR,Item-level refunds,UC-08,,,/includes/refunds/,Unmapped
+FR-3.5,FR,Order→Booking hooks,UC-03,,,/includes/woocommerce/hooks.php,Unmapped
+FR-3.6,FR,WooCommerce inventory sync,UC-03,,,/includes/woocommerce/inventory.php,Unmapped
+FR-4.1,FR,Itinerary timeline,UC-01,,,/includes/itinerary/timeline.php,Unmapped
+FR-4.2,FR,.ics export (RFC 5545),UC-06,AC-4.2,,/includes/ics/,Unmapped
+FR-4.3,FR,Offline itinerary,UC-06,,,/includes/itinerary/offline.php,Unmapped
+FR-5.1,FR,Scheduling + forms,UC-05,,,/includes/scheduling/,Unmapped
+FR-5.2,FR,Sensitive data gates,UC-05,AC-5.2,,/includes/privacy/health.php,Unmapped
+FR-6.1,FR,Email/SMS,UC-07,,,/includes/communications/,Unmapped
+FR-6.2,FR,Broadcasts,UC-07,,,/includes/communications/broadcast.php,Unmapped
+FR-6.3,FR,Urgent alerts,UC-07,,,/includes/communications/alerts.php,Unmapped
+FR-7.1,FR,Provider onboarding,UC-04,,,/includes/provider/onboarding.php,Unmapped
+FR-7.2,FR,Rate plans & commissions,UC-04,,,/includes/provider/rates.php,Unmapped
+FR-7.3,FR,Provider APIs/webhooks,UC-04,,,/includes/provider/api.php,Unmapped
+FR-8.1,FR,Dashboards,UC-02,,,/includes/admin/dashboards.php,Unmapped
+FR-8.2,FR,Finance exports,UC-02,,,/includes/admin/exports.php,Unmapped
+FR-8.3,FR,Immutable audit,UC-08,,,/includes/audit/immutable.php,Unmapped
+FR-9.1,FR,Emergency info,UC-01,,,/includes/emergency/,Unmapped
+FR-9.2,FR,Waivers/consents,UC-05,,,/includes/consent/,Unmapped
+FR-4.3,FR,Offline itinerary,,,,,Unmapped
+FR-5.1,FR,Scheduling + forms,,,,,Unmapped
+FR-5.2,FR,Sensitive data gates,,,,,Unmapped
+FR-6.1,FR,Email/SMS,,,,,Unmapped
+FR-6.2,FR,Broadcasts,,,,,Unmapped
+FR-6.3,FR,Urgent alerts,,,,,Unmapped
+FR-7.1,FR,Provider onboarding,,,,,Unmapped
+FR-7.2,FR,Rate plans & commissions,,,,,Unmapped
+FR-7.3,FR,Provider APIs/webhooks,,,,,Unmapped
+FR-8.1,FR,Dashboards,,,,,Unmapped
+FR-8.2,FR,Finance exports,,,,,Unmapped
+FR-8.3,FR,Immutable audit,,,,,Unmapped
+FR-9.1,FR,Emergency info,,,,,Unmapped
+FR-9.2,FR,Waivers/consents,,,,,Unmapped
+FR-10.1,FR,Delivery catalog extension,UC-11,,,/includes/delivery/catalog.php,Unmapped
+FR-10.2,FR,Delivery cart integration,UC-11,,,/includes/delivery/cart.php,Unmapped
+FR-10.3,FR,Delivery eligibility validation,UC-11,,,/includes/delivery/validation.php,Unmapped
+FR-10.4,FR,Location-based delivery options,UC-11,,,/includes/delivery/location.php,Unmapped
+FR-10.5,FR,Time-window delivery,UC-11,AC-10.5,,/includes/delivery/windows.php,Unmapped
+FR-10.6,FR,Multi-location delivery handling,UC-11,,,/includes/delivery/locations.php,Unmapped
+FR-10.7,FR,Delivery checkout integration,UC-11,,,/includes/delivery/checkout.php,Unmapped
+FR-10.8,FR,Delivery coupon system,UC-11,,,/includes/delivery/coupons.php,Unmapped
+FR-10.9,FR,DeliveryOrder lifecycle,UC-11,,,/includes/delivery/lifecycle.php,Unmapped
+FR-10.10,FR,Live ETA updates,UC-11,AC-10.10,,/includes/delivery/eta.php,Unmapped
+FR-10.11,FR,Proof of delivery,UC-12,AC-10.11,,/includes/delivery/proof.php,Unmapped
+FR-10.12,FR,Delivery itinerary integration,UC-11,,,/includes/delivery/itinerary.php,Unmapped
+FR-10.13,FR,Delivery order edits/cancellations,UC-11,AC-10.13,,/includes/delivery/edits.php,Unmapped
+FR-10.14,FR,Delivery substitutions,UC-11,AC-10.14,,/includes/delivery/substitutions.php,Unmapped
+FR-10.15,FR,Delivery refunds,UC-11,,,/includes/delivery/refunds.php,Unmapped
+FR-10.16,FR,Vendor inventory management,UC-11,,,/includes/vendor/inventory.php,Unmapped
+FR-10.17,FR,Courier mobile interface,UC-12,,,/includes/courier/mobile.php,Unmapped
+FR-10.18,FR,Multi-vendor order support,UC-11,,,/includes/delivery/multi-vendor.php,Unmapped
+FR-11.1,FR,Theme customization framework,,,,,/includes/white-label/themes.php,Unmapped
+FR-11.2,FR,CSS/SCSS customization,,,,,/includes/white-label/styles.php,Unmapped
+FR-11.3,FR,Industry template variations,,,,,/includes/white-label/templates.php,Unmapped
+FR-11.4,FR,Industry-specific presets,,,,,/includes/white-label/presets.php,Unmapped
+FR-11.5,FR,Feature toggling system,,,,,/includes/white-label/features.php,Unmapped
+FR-11.6,FR,Configuration versioning,,,,,/includes/white-label/versions.php,Unmapped
+FR-11.7,FR,Multisite deployment,,,,,/includes/white-label/multisite.php,Unmapped
+FR-11.8,FR,Client-specific domains,,,,,/includes/white-label/domains.php,Unmapped
+FR-11.9,FR,Centralized user management,,,,,/includes/white-label/users.php,Unmapped
+FR-11.10,FR,Secure licensing system,,,,,/includes/licensing/,Unmapped
+FR-11.11,FR,Usage analytics & reporting,,,,,/includes/white-label/analytics.php,Unmapped
+FR-11.12,FR,Automatic updates system,,,,,/includes/white-label/updates.php,Unmapped
+NFR-SEC-1,NFR,OWASP ASVS L2 controls,,,,/security/controls/,Unmapped
+NFR-SEC-2,NFR,MFA policy (NIST 800-63B-4),UC-01,,,/security/mfa/,Unmapped
+NFR-SEC-3,NFR,Data encryption (TLS/rest),,,,,/security/encryption/,Unmapped
+NFR-SEC-4,NFR,API authorization (BOLA/BFLA),,,,,/security/api/,Unmapped
+NFR-SEC-5,NFR,Penetration testing schedule,,,,,/security/testing/,Unmapped
+NFR-SEC-D1,NFR,Delivery handoff security,UC-12,,,/includes/delivery/security.php,Unmapped
+NFR-PRV-1,NFR,GDPR/CCPA DSR workflows,UC-05,,,/privacy/dsr/,Unmapped
+NFR-PRV-2,NFR,HIPAA Security Rule compliance,UC-05,,,/privacy/hipaa/,Unmapped
+NFR-PRV-D1,NFR,Location opt-in privacy,UC-11,,,/includes/delivery/privacy.php,Unmapped
+NFR-PRV-D2,NFR,Photo minimization privacy,UC-12,,,/includes/delivery/photos.php,Unmapped
+NFR-A11Y-1,NFR,WCAG 2.2 AA compliance,"UC-01,UC-03,UC-11",AC-A11Y,,/a11y/,Unmapped
+NFR-PERF-1,NFR,Page load & API latency targets,,,,,/performance/,Unmapped
+NFR-PERF-2,NFR,Concurrent session support,,,,,/performance/sessions/,Unmapped
+NFR-PERF-D1,NFR,Delivery ETA update performance,UC-11,,,/includes/delivery/performance.php,Unmapped
+NFR-REL-1,NFR,Uptime & recovery targets,,,,/ops/sre/,Unmapped
+NFR-REL-2,NFR,Graceful degradation,,,,,/reliability/degradation/,Unmapped
+NFR-REL-D1,NFR,Delivery slot allocation integrity,UC-11,,,/includes/delivery/slots.php,Unmapped
+NFR-REL-D2,NFR,Delivery API failure handling,UC-11,,,/includes/delivery/reliability.php,Unmapped
+NFR-OBS-1,NFR,Structured logging system,,,,,/observability/logging/,Unmapped
+NFR-OBS-2,NFR,Metrics & alerting,,,,,/observability/metrics/,Unmapped
+NFR-I18N-1,NFR,Language negotiation (BCP 47),,,,,/internationalization/,Unmapped
+NFR-I18N-2,NFR,Phone number E.164 validation,,,,,/includes/validation/phone.php,Unmapped
+INT-PAYS-1,INT,WooCommerce hosted payments,UC-03,AC-3.2,,/includes/payments/,Unmapped
+INT-DEL-1,INT,Vendor API,UC-11,,,/includes/delivery/api/,Unmapped
+INT-P1,INT,Stripe payment flow integration,UC-10,AC-10.1,,/includes/payments/stripe.php,Unmapped
+INT-P2,INT,WordPress role mapping,UC-01,AC-1.4,,/includes/auth/wp-roles.php,Unmapped
+INT-P3,INT,Session state management,UC-01,,,/includes/auth/sessions.php,Unmapped
+INT-D1,INT,SMS delivery confirmation flow,UC-11,AC-11.8,,/includes/delivery/sms.php,Unmapped
+INT-D2,INT,Photo upload workflow,UC-12,AC-12.4,,/includes/delivery/photos.php,Unmapped
+INT-D3,INT,ETA update workflow,UC-11,AC-11.5,,/includes/delivery/eta.php,Unmapped
+INT-W1,INT,White-label domain routing,UC-02,AC-2.2,,/includes/white-label/routing.php,Unmapped
+INT-W2,INT,Custom styling override,UC-02,AC-2.3,,/includes/white-label/styles.php,Unmapped
+INT-API1,INT,External API authentication,,,,,/includes/api/auth.php,Unmapped
+INT-WP1,INT,WordPress hooks integration,,,,,/includes/wp-hooks.php,Unmapped
+BR-60,BR,Delivery slot capacity,UC-11,AC-10.5,,/includes/delivery/slots.php,Unmapped
+BR-B1,BR,Booking confirmation workflow,UC-03,AC-3.3,,/includes/booking/,Unmapped
+BR-B2,BR,Cancellation policy enforcement,UC-04,AC-4.1,,/includes/booking/cancel.php,Unmapped
+BR-B3,BR,Modification window rules,UC-04,AC-4.2,,/includes/booking/modify.php,Unmapped
+BR-P1,BR,Payment processing validation,UC-10,AC-10.2,,/includes/payments/validate.php,Unmapped
+BR-P2,BR,Refund calculation rules,UC-10,AC-10.6,,/includes/payments/refunds.php,Unmapped
+BR-D1,BR,Delivery assignment logic,UC-11,AC-11.2,,/includes/delivery/assign.php,Unmapped
+BR-D2,BR,Service area validation,UC-11,AC-11.3,,/includes/delivery/areas.php,Unmapped
+BR-W1,BR,White-label tenant isolation,UC-02,AC-2.4,,/includes/white-label/isolation.php,Unmapped
+BR-W2,BR,Custom pricing rules,UC-02,AC-2.5,,/includes/white-label/pricing.php,Unmapped
+BR-A1,BR,User permission escalation,UC-01,AC-1.5,,/includes/auth/permissions.php,Unmapped
+DATA-S1,DATA,Customer PII schema,UC-05,AC-5.1,,/includes/data/schema.php,Unmapped
+DATA-S2,DATA,Booking transaction schema,UC-03,AC-3.4,,/includes/data/booking-schema.php,Unmapped
+DATA-S3,DATA,Payment audit trail schema,UC-10,AC-10.7,,/includes/data/payment-schema.php,Unmapped
+DATA-S4,DATA,Delivery tracking schema,UC-11,AC-11.9,,/includes/data/delivery-schema.php,Unmapped
+DATA-R1,DATA,Data retention policies,UC-05,AC-5.2,,/includes/data/retention.php,Unmapped
+DATA-R2,DATA,Backup and recovery procedures,UC-05,AC-5.3,,/includes/data/backup.php,Unmapped
+DATA-E1,DATA,Encryption at rest implementation,UC-05,AC-5.4,,/includes/data/encryption.php,Unmapped
+DATA-M1,DATA,Data migration procedures,UC-05,AC-5.5,,/includes/data/migration.php,Unmapped
+CG-1,NFR,Baseline SRS with CR workflow,,,,,Unmapped
+CG-2,NFR,Definition of Ready/Done,,,,,Unmapped
+CG-3,NFR,UAT plan and sign-off gate,,,,,Unmapped
+CG-4,NFR,Consent banner with logging,,,,,Unmapped
+CG-5,NFR,DSR flows implementation,,,,,Unmapped
+PAYS-CSP-1,NFR,CSP/SRI on checkout pages,,,,,Unmapped
+PAYS-ELIG-2,NFR,SAQ-A eligibility maintenance,,,,,Unmapped
+UN-1,NFR,Full data removal on uninstall,,,,,Unmapped
+UN-2,NFR,WP privacy tools integration,,,,,Unmapped
+A11Y-TP-1,NFR,WCAG 2.2 AA test plan,,,,,Unmapped
+SEC-DISC-1,NFR,Security disclosure policy,,,,,Unmapped
